@@ -18,6 +18,13 @@ Feature: Promo codes
           | SUMMER25  | This code has expired   | £40.00 |
           | NOTACODE  | We don't recognise this | £40.00 |
 
+    @AUTOMATED @regression @WEB-17 
+    Scenario: Pressing Enter twice applies the promo code once
+        When I type the promo code "WELCOME10"
+        And I press Enter twice quickly
+        Then my basket total is £36.00
+        And the promo code is listed once
+
     @AUTOMATED @regression @WEB-11 @WEB-17 @WEB-19 
     Scenario: Only one promo code per order
         Given I applied the promo code "WELCOME10"
