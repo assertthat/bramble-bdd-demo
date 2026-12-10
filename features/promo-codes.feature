@@ -31,4 +31,5 @@ Feature: Promo codes
         When I apply the promo code "FREESHIP"
         Then I see the message "Only one promo code can be used per order"
         And my basket total is £36.00
+        And the promo code "FREESHIP" is not applied
 
