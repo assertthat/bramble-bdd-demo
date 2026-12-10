@@ -23,7 +23,7 @@ Feature: Promo codes
         When I type the promo code "WELCOME10"
         And I press Enter twice quickly
         Then my basket total is £36.00
-        And the promo code is listed once
+        And the promo code "WELCOME10" is listed once
 
     @AUTOMATED @regression @WEB-11 @WEB-17 @WEB-19 
     Scenario: Only one promo code per order
